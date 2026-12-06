@@ -3,22 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>wolfgrey.ai — AI enablement for service businesses</title>
-  <meta name="description" content="AI consulting and automation for small service businesses. We build the AI agents that answer leads, follow up, and cut busywork. Book a call.">
+  <title>Agent Ready websites — wolfgrey.ai</title>
+  <meta name="description" content="We make your website Agent Ready, so AI assistants and agents can find your business, understand what you offer and book you. Built in three weeks, verified in week four. $7,500, then $499 a month.">
   <link rel="canonical" href="https://wolfgrey.ai/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="wolfgrey.ai">
-  <meta property="og:title" content="wolfgrey.ai — Growth requires /skills">
-  <meta property="og:description" content="AI consulting, growth systems, custom tools and social presence for service businesses.">
+  <meta property="og:title" content="Make your site ready for /agents — wolfgrey.ai">
+  <meta property="og:description" content="Agent Ready websites for service businesses doing $1M+ a year. Built in three weeks, verified in week four.">
   <meta property="og:url" content="https://wolfgrey.ai/">
   <meta property="og:image" content="https://wolfgrey.ai/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="wolfgrey.ai — Growth requires /skills">
+  <meta property="og:image:alt" content="Make your site ready for /agents — wolfgrey.ai">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@__wolfgrey__">
-  <meta name="twitter:title" content="wolfgrey.ai — Growth requires /skills">
-  <meta name="twitter:description" content="AI consulting, growth systems, custom tools and social presence for service businesses.">
+  <meta name="twitter:title" content="Make your site ready for /agents — wolfgrey.ai">
+  <meta name="twitter:description" content="Agent Ready websites for service businesses doing $1M+ a year. Built in three weeks, verified in week four.">
   <meta name="twitter:image" content="https://wolfgrey.ai/og-image.png">
   <meta name="theme-color" content="#1B1919">
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -127,7 +127,7 @@
     .hero-copy { position: relative; z-index: 1; padding: clamp(6rem, 14vw, 11rem) var(--pad) clamp(6rem, 12vw, 9.5rem); max-width: 45rem; }
     .hero .kicker { margin-bottom: 1.375rem; font-size: .9375rem; color: var(--on-char-2); letter-spacing: -0.005em; }
     .hero h1 { font-size: clamp(2.9rem, 6.6vw, 5rem); line-height: 1.02; letter-spacing: -0.045em; }
-    .hero h1 .cmd { font-family: var(--mono); font-weight: 400; letter-spacing: -0.06em; font-size: .94em; }
+    .hero h1 .cmd { white-space: nowrap; font-family: var(--mono); font-weight: 400; letter-spacing: -0.06em; font-size: .94em; }
     .caret { display: inline-block; width: .5em; height: .82em; margin-left: .05em; vertical-align: -.06em; background: var(--red-bright); animation: blink 1.1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
     .hero .lede { margin-top: 1.75rem; font-size: clamp(1.0625rem, 1.5vw, 1.1875rem); color: var(--on-char); opacity: .86; max-width: 40ch; }
@@ -167,112 +167,9 @@
     .tags { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.125rem; list-style: none; }
     .tags li { font-size: .8125rem; color: var(--text-2); padding: .25rem .625rem; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); }
 
-    /* Process (dark, interactive) */
+    /* Section heads */
     .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1.5rem; flex-wrap: wrap; padding: clamp(3.5rem, 8vw, 6rem) var(--pad) clamp(2.5rem, 5vw, 3.5rem); }
     .section-head h2 { max-width: 20ch; }
-    .phases { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
-    .phase-list { border-right: 1px solid var(--line); }
-    .phase { display: block; width: 100%; position: relative; padding: 1.625rem var(--pad); border-bottom: 1px solid var(--line); }
-    .phase:last-child { border-bottom: 0; }
-    .phase-top { display: flex; align-items: center; gap: 1rem; font-size: 1.0625rem; font-weight: 500; }
-    .phase-top svg { color: var(--on-char-3); transition: color .2s; }
-    .phase[aria-selected="true"] .phase-top svg { color: var(--red-bright); }
-    .phase-top .step { font-family: var(--mono); font-size: .8125rem; color: var(--on-char-3); font-weight: 400; margin-left: auto; }
-    .phase-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s ease; }
-    .phase-body > p { overflow: hidden; color: var(--on-char-2); font-size: .9375rem; padding-left: 2.25rem; max-width: 48ch; }
-    .phase[aria-selected="true"] .phase-body { grid-template-rows: 1fr; }
-    .phase[aria-selected="true"] .phase-body > p { padding-top: .75rem; }
-    .phase-bar { position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; }
-    .phase-bar i { display: block; height: 100%; width: 0; background: var(--on-char); }
-    .phase[aria-selected="true"] .phase-bar i { animation: fill var(--dur, 7s) linear forwards; }
-    .phases.paused .phase-bar i { animation: none; width: 0; }
-    @keyframes fill { to { width: 100%; } }
-    .stage { position: relative; min-height: 26.25rem; }
-    .stage .tag { position: absolute; top: 1.25rem; right: 1.25rem; font-size: .75rem; font-family: var(--mono); color: var(--on-char-2); padding: .25rem .625rem; border: 1px solid var(--line); border-radius: .375rem; background: var(--char-2); display: flex; align-items: center; gap: .5rem; z-index: 1; }
-    .stage .tag::before { content: ''; width: .375rem; height: .375rem; border-radius: 50%; background: var(--red-bright); }
-    .diagram { position: absolute; inset: 0; display: grid; place-items: center; padding: 3.5rem 1.5rem 2rem; opacity: 0; visibility: hidden; transition: opacity .4s, visibility .4s; }
-    .diagram.on { opacity: 1; visibility: visible; }
-    .diagram svg { width: 100%; max-width: 31.25rem; height: auto; overflow: visible; font-family: var(--sans); }
-    .d-label { fill: var(--on-char-2); font-size: 12px; text-anchor: middle; letter-spacing: -0.01em; }
-    .d-text { fill: var(--on-char); font-size: 13px; letter-spacing: -0.01em; }
-    .d-dim { fill: var(--on-char-3); }
-    .d-line { stroke: rgba(255, 255, 255, .35); stroke-dasharray: 3 4; fill: none; }
-    .diagram.on .d-flow { animation: flow 1.2s linear infinite; }
-    @keyframes flow { to { stroke-dashoffset: -14; } }
-    /* Isometric step diagrams share the Fig 0.1 parts; tiles scan red, then settle lit */
-    .diagram .sm-slab, .diagram .sm-edge, .diagram .sm-glyph { transition: stroke .25s; }
-    .t.scan .sm-slab, .t.scan .sm-edge, .t.scan .sm-glyph { stroke: #FF4D4D; }
-    .t.done .sm-slab, .t.done .sm-edge, .card.lit .sm-slab, .card.lit .sm-edge, .agent .sm-slab, .agent .sm-edge { stroke: rgba(255, 255, 255, .7); }
-    .t.done .sm-glyph, .card.lit .sm-glyph, .agent .sm-glyph { stroke: var(--on-char); }
-    .wolf-use { fill: var(--on-char-2); transition: fill .4s; }
-    .card.lit .wolf-use { fill: var(--on-char); }
-    .ring-plate { fill: none; stroke: #FF4D4D; }
-    .fade { opacity: 0; transition: opacity .35s; }
-    .fade.show { opacity: 1; }
-    .diagram.on .ring { animation: ring 2s ease-out infinite; }
-    @keyframes ring { 0% { opacity: .7; } 70%, 100% { opacity: 0; } }
-    .ring { opacity: 0; }
-    .ticker { transition: opacity .3s; }
-
-    /* System map (dark): isometric figure, hover a part to trace its connections */
-    .sys { position: relative; border-top: 1px solid var(--line); background: var(--char); padding: 1.125rem var(--pad) 1.25rem; }
-    .sys-top, .sys-foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-size: .6875rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--on-char-3); }
-    .sys-top .sys-fig { font-family: var(--mono); font-size: .75rem; font-weight: 400; letter-spacing: 0; text-transform: none; }
-    .sys.reading #sys-desc { color: var(--on-char); letter-spacing: .02em; text-transform: none; font-size: .8125rem; }
-    .sys-stage { padding: .75rem 0; }
-    .sm-svg { display: block; width: 100%; max-width: 65rem; height: auto; margin: 0 auto; font-family: var(--sans); }
-    .sm-svg text { transition: fill .3s; }
-    .sm-floor { fill: none; stroke: rgba(255, 255, 255, .05); }
-    .sm-trace, .sm-lane { fill: none; stroke: rgba(255, 255, 255, .14); transition: stroke .3s, opacity .3s; }
-    .sm-lane { stroke-dasharray: 3 4; stroke: rgba(255, 255, 255, .26); }
-    .sm-trace.on, .sm-lane.on { stroke: rgba(255, 255, 255, .55); }
-    .sm-arrow { fill: none; stroke: rgba(255, 255, 255, .4); }
-    .sm-slab, .sm-edge { fill: var(--char); stroke: rgba(255, 255, 255, .24); transition: stroke .3s; }
-    .sm-plate { fill: #141212; stroke: rgba(255, 255, 255, .16); }
-    .sm-hit { fill: transparent; }
-    .sm-glyph { fill: none; stroke: var(--on-char-2); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: stroke .3s; }
-    .sm-mark rect { fill: var(--on-char-2); transition: fill .3s; }
-    .sm-box { fill: none; stroke: rgba(255, 255, 255, .3); transition: fill .3s; }
-    .sm-box.on { fill: var(--red-bright); stroke: var(--red-bright); }
-    .sm-row { fill: none; stroke: rgba(255, 255, 255, .24); }
-    .sm-live { fill: var(--red-bright); }
-    .sm-pkt .f { fill: var(--char); }
-    .sm-pkt path { stroke: rgba(255, 255, 255, .75); stroke-linejoin: round; }
-    .sm-pkt.fix path { stroke: var(--red-bright); }
-    .sm-title { font-size: 22px; font-weight: 500; letter-spacing: -0.03em; fill: var(--on-char); }
-    .sm-head, .sm-fn { font-size: 11.5px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; fill: var(--on-char-3); }
-    .sm-fn { fill: var(--on-char-2); }
-    .sm-name { font-size: 15px; fill: var(--on-char-2); }
-    .sm-strong { font-size: 17px; font-weight: 500; fill: var(--on-char); }
-    .sm-sub { font-size: 13px; fill: var(--on-char-3); }
-    .sm-cmd { font-family: var(--mono); font-size: 15px; letter-spacing: -0.02em; fill: var(--on-char); }
-    .sm-slash { fill: var(--red-bright); }
-    .sm-part.hot .sm-slab, .sm-part.hot .sm-edge { stroke: rgba(255, 255, 255, .7); }
-    .sm-part.hot .sm-glyph { stroke: var(--red-bright); }
-    .sm-part.hot .sm-mark rect { fill: var(--red-bright); }
-    .sm-part.hot .sm-name { fill: var(--on-char); }
-    .sys-list { display: none; list-style: none; max-width: 32.5rem; margin: .5rem auto; }
-    .sys-node { position: relative; padding: .875rem 1rem; border: 1px solid var(--line); border-radius: .375rem; background: var(--char-2); }
-    .sys-node + .sys-node { margin-top: 1.5rem; }
-    .sys-node + .sys-node::before { content: ''; position: absolute; left: 50%; top: -1.5625rem; height: 1.5rem; border-left: 1px dashed rgba(255, 255, 255, .26); }
-    .sys-head { display: flex; align-items: center; gap: .5rem; font-size: .6875rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--on-char-3); }
-    .sys-chips { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem 1.125rem; margin-top: .75rem; font-size: .9375rem; }
-    .sys-chips li { display: flex; align-items: center; gap: .5rem; }
-    .sys-chips svg { color: var(--on-char-2); }
-    .sys-chips .sys-more { color: var(--on-char-3); }
-    .sys-rows { list-style: none; display: grid; gap: .5rem; margin-top: .75rem; font-size: .9375rem; color: var(--on-char-2); }
-    .sys-rows code { font-family: var(--mono); color: var(--on-char); margin-right: .625rem; letter-spacing: -0.02em; }
-    .sys-rows code span { color: var(--red-bright); }
-    .sys-core { text-align: center; }
-    .sys-core .sys-head { justify-content: center; margin-top: .25rem; }
-    .sys-title { font-size: 1.1875rem; font-weight: 500; letter-spacing: -0.02em; }
-    .sys-dot { width: .375rem; height: .375rem; border-radius: 50%; background: var(--red-bright); }
-    .sys-sub { margin-top: .5rem; font-size: .875rem; color: var(--on-char-2); }
-    @media (max-width: 959px) {
-      .sm-svg { display: none; }
-      .sys-list { display: block; }
-      .sys-foot span:first-child { display: none; }
-    }
 
     /* Compare */
     .compare { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
@@ -287,9 +184,6 @@
     .compare > div + div li { color: var(--on-char); }
 
     /* About + FAQ (light) */
-    .about-copy p { color: var(--text-2); max-width: 54ch; }
-    .about-copy p + p { margin-top: 1.125rem; }
-    .about-copy .big { color: var(--ink); font-size: clamp(1.25rem, 2vw, 1.5rem); line-height: 1.4; letter-spacing: -0.025em; font-weight: 500; }
     .faq details { border-bottom: 1px solid var(--line); }
     .faq details:last-child { border-bottom: 0; }
     .faq summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.5rem var(--pad); font-size: 1.0625rem; font-weight: 500; letter-spacing: -0.02em; }
@@ -359,14 +253,10 @@
 
     @media (max-width: 900px) {
       .nav-links { display: none; }
-      .split, .phases, .compare { grid-template-columns: 1fr; }
+      .split, .compare { grid-template-columns: 1fr; }
       .split > .cell + .cell, .split > div + div { border-left: 0; border-top: 1px solid var(--line); }
       .compare > div + div { border-left: 0; border-top: 1px solid var(--line); }
-      .phase-list { border-right: 0; border-bottom: 1px solid var(--line); }
       .sticky { position: static; }
-      .stage { min-height: 21.25rem; }
-      .diagram { padding: 3.5rem .5rem 1.5rem; }
-      .diagram svg { max-width: none; }
     }
     /* Motion layer: only applied when JS adds .motion (skipped for reduced motion) */
     :root { --ease-expo: cubic-bezier(.16, 1, .3, 1); --ease-quart: cubic-bezier(.25, 1, .5, 1); }
@@ -389,24 +279,46 @@
     .feature:hover .icon-box { border-color: rgba(10, 10, 10, .22); background: var(--paper); }
     .feature:hover .icon-box svg { transform: translateY(-.125rem); }
 
-    .motion .sm-live { animation: sm-pulse 2.4s ease-in-out infinite; }
-    @keyframes sm-pulse { 50% { opacity: .35; } }
-    .motion .sys .sm-trace { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.4s var(--ease-expo) calc(var(--i) * 70ms + 250ms), stroke .3s, opacity .3s; }
-    .motion .sys.in .sm-trace { stroke-dashoffset: 0; }
-    .motion .sys .sm-part, .motion .sys .sm-lane, .motion .sys .sm-arrow, .motion .sys .sm-svg > text { opacity: 0; translate: 0 10px; transition: opacity .7s var(--ease-quart), translate .7s var(--ease-quart); transition-delay: calc(var(--i, 6) * 70ms); }
-    .motion .sys.in .sm-part, .motion .sys.in .sm-lane, .motion .sys.in .sm-arrow, .motion .sys.in .sm-svg > text { opacity: 1; translate: none; }
-    .motion .sys.done .sm-part, .motion .sys.done .sm-lane { transition-duration: .3s; transition-delay: 0s; }
-    .sys .sm-svg .sm-part.dim { opacity: .35; }
-    .sys .sm-svg .sm-trace.dim, .sys .sm-svg .sm-lane.dim { opacity: .4; }
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       .pill:active { transform: none; }
       .feature:hover h3 code::after { animation: none; }
       .caret { animation: none; }
-      .rotator, .rotator .word, .phase-body, .diagram { transition: none; }
-      .diagram.on .d-flow, .diagram.on .ring { animation: none; }
-      .phase-bar { display: none; }
+      .rotator, .rotator .word { transition: none; }
+    }
+    /* ---------- Agent Ready offer ---------- */
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); }
+    .steps > li { list-style: none; padding: clamp(2rem, 4vw, 2.75rem) var(--pad) clamp(2.5rem, 5vw, 3.25rem); }
+    .steps > li + li { border-left: 1px solid var(--line); }
+    .steps .step-n { display: block; font-family: var(--mono); font-size: .875rem; color: var(--red-bright); margin-bottom: 1.25rem; }
+    .steps .when { display: block; font-size: .8125rem; color: var(--text-3); margin-bottom: .375rem; }
+    .steps p { margin-top: .625rem; color: var(--text-2); font-size: 1rem; }
+    .incl { list-style: none; }
+    .incl li { display: flex; gap: .875rem; align-items: baseline; padding: 1.125rem var(--pad); border-top: 1px solid var(--line); font-size: 1.0625rem; }
+    .incl li:first-child { border-top: 0; }
+    .incl svg.i { color: var(--red); transform: translateY(.25rem); }
+    .price { padding: clamp(3rem, 7vw, 5.5rem) var(--pad); display: flex; flex-direction: column; gap: 1.5rem; }
+    .price-card { border: 1px solid var(--line); border-radius: .375rem; background: var(--paper-2); }
+    .price-row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 1.25rem 1.5rem; }
+    .price-row + .price-row { border-top: 1px solid var(--line); }
+    .price-row b { font-weight: 500; font-size: clamp(1.6rem, 2.6vw, 2rem); letter-spacing: -0.04em; white-space: nowrap; }
+    .price-row b small { font-size: .9375rem; color: var(--text-2); letter-spacing: -0.01em; }
+    .price-row span { color: var(--text-2); font-size: .9375rem; }
+    .price-row span strong { display: block; color: var(--ink); font-weight: 500; font-size: 1.0625rem; }
+    .price-note { color: var(--text-2); font-size: .9375rem; max-width: 46ch; }
+    .price .actions { display: flex; align-items: center; gap: 1.75rem; flex-wrap: wrap; }
+    .closing-cta .actions { display: flex; align-items: center; gap: 1.75rem; flex-wrap: wrap; }
+    .closing-cta .text-link { color: var(--on-char-2); }
+    .closing-cta .text-link:hover { color: var(--on-char); }
+    @media (max-width: 900px) {
+      .steps { grid-template-columns: 1fr 1fr; }
+      .steps > li:nth-child(3) { border-left: 0; }
+      .steps > li:nth-child(n+3) { border-top: 1px solid var(--line); }
+    }
+    @media (max-width: 560px) {
+      .steps { grid-template-columns: 1fr; }
+      .steps > li + li { border-left: 0; border-top: 1px solid var(--line); }
     }
   </style>
   <script type="application/ld+json">
@@ -421,105 +333,45 @@
       "url": "https://wolfgrey.ai/",
       "logo": "https://wolfgrey.ai/logo.png",
       "image": "https://wolfgrey.ai/og-image.png",
-      "description": "AI enablement firm for small and midsize service businesses: AI consulting and implementation, AI growth strategies, custom tooling for teams, and social presence.",
+      "description": "wolfgrey makes websites Agent Ready: findable, understandable and bookable by AI assistants and agents, for service businesses doing $1M or more a year.",
       "email": "hey@wolfgrey.ai",
-      "sameAs": [
-        "https://x.com/__wolfgrey__"
-      ],
-      "knowsAbout": [
-        "AI consulting",
-        "AI automation",
-        "AI agents",
-        "AI implementation"
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Skills",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "AI consulting & implementation"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "AI growth strategies"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Custom tooling for teams"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Social presence"
-            }
-          }
-        ]
-      }
+      "sameAs": ["https://x.com/__wolfgrey__"],
+      "knowsAbout": ["Agent-ready websites", "Answer engine optimization", "Structured data", "AI agents"],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "name": "Agent Ready website",
+          "description": "Find, understand and act work on your existing website, built in three weeks, with a rescan in week four.",
+          "price": "7500",
+          "priceCurrency": "USD",
+          "itemOffered": { "@type": "Service", "name": "Agent Ready website" }
+        },
+        {
+          "@type": "Offer",
+          "name": "Agent Ready maintenance",
+          "description": "Monthly rescans, AI visibility reports and updates as assistants and standards change.",
+          "priceSpecification": { "@type": "UnitPriceSpecification", "price": "499", "priceCurrency": "USD", "unitCode": "MON" },
+          "itemOffered": { "@type": "Service", "name": "Agent Ready maintenance" }
+        }
+      ]
     },
     {
       "@type": "WebSite",
       "@id": "https://wolfgrey.ai/#site",
       "url": "https://wolfgrey.ai/",
       "name": "wolfgrey.ai",
-      "publisher": {
-        "@id": "https://wolfgrey.ai/#org"
-      }
+      "publisher": { "@id": "https://wolfgrey.ai/#org" }
     },
     {
       "@type": "FAQPage",
-      "@id": "https://wolfgrey.ai/#faq",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Do we need to be technical?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. We do the technical work and explain everything in plain language. Your team just uses the result."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does it cost?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It depends on scope. Most engagements are a one-time build plus an optional monthly plan to keep things running and improving. You'll get a clear quote after our first call."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What tools do you work with?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Whatever you already use: HubSpot, Microsoft 365, Google Workspace, Zoho, Notion, QuickBooks and more. When nothing off the shelf fits, we build it."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who writes our social posts?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "AI drafts each post from your ideas, expertise and voice. We curate and refine them, and nothing is published until you approve it."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where do we start?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Book a call. We'll talk through how your business runs and point to the first place AI can make a difference."
-          }
-        }
+        { "@type": "Question", "name": "What is an Agent Ready website?", "acceptedAnswer": { "@type": "Answer", "text": "A website an AI assistant or agent can find, understand and act on. It can reach your pages, state what you do, where and for how much, and finish a task such as booking a call or requesting a quote." } },
+        { "@type": "Question", "name": "Do we have to rebuild our site?", "acceptedAnswer": { "@type": "Answer", "text": "No. You keep the site you have. We rebuild what sits underneath it so search engines, answer engines and agents can all use it." } },
+        { "@type": "Question", "name": "Do you guarantee we'll show up in ChatGPT?", "acceptedAnswer": { "@type": "Answer", "text": "No. Nobody can promise placement in AI answers, and we won't. We commit to what we control: every key page reachable, structured data without errors, and every quote, booking and contact path completed by an agent in the week-four rescan. AI visibility we measure and report each month." } },
+        { "@type": "Question", "name": "What does maintenance cover?", "acceptedAnswer": { "@type": "Answer", "text": "Monthly rescans, an AI visibility report, and updates as the assistants and standards change, for $499 a month from launch." } },
+        { "@type": "Question", "name": "How much of our time does it take?", "acceptedAnswer": { "@type": "Answer", "text": "Very little. You grant access once and approve customer-facing wording once. We do the rest." } },
+        { "@type": "Question", "name": "What happens after launch?", "acceptedAnswer": { "@type": "Answer", "text": "Most clients keep us on to keep the site Agent Ready. Some go further and have our agents handle lead follow-up, calls and booking. That starts with a $5,000 audit, credited in full toward the build." } },
+        { "@type": "Question", "name": "Can we see where our site stands first?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Run the free scan at wolfgrey.ai/agent-ready. It checks your site the way an agent would and takes under a minute." } }
       ]
     }
   ]
@@ -529,19 +381,10 @@
 <body>
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M3 13l2.5-7h13L21 13v6H3z"/><path d="M3 13h5l1.5 2.5h5L16 13h5"/></symbol>
-    <symbol id="i-crm" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.8.7 3 2.5 3.5 5.2"/></symbol>
     <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
-    <symbol id="i-sheet" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9.5h17M3.5 15h17M10 4v16"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
     <symbol id="i-agent" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="2.5"/><path d="M12 3v4M9 12.5v1.5M15 12.5v1.5"/></symbol>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
-    <symbol id="i-blocks" viewBox="0 0 24 24"><rect x="3.5" y="13" width="7.5" height="7.5" rx="1"/><rect x="13" y="13" width="7.5" height="7.5" rx="1"/><rect x="8.25" y="3.5" width="7.5" height="7.5" rx="1"/></symbol>
-    <symbol id="i-loop" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4.5h-4.5"/></symbol>
-    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></symbol>
-    <symbol id="i-grow" viewBox="0 0 24 24"><path d="M3.5 17l5.5-5.5 4 4 7.5-8"/><path d="M15 7.5h5.5V13"/></symbol>
-    <symbol id="i-post" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
     <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
   </svg>
@@ -550,9 +393,10 @@
     <div class="nav-inner">
       <a href="/" class="nav-logo" aria-label="wolfgrey.ai home"><img src="/wolf-mark-white.png" alt="wolfgrey" width="28" height="32"></a>
       <ul class="nav-links">
-        <li><a href="#skills">Services</a></li>
-        <li><a href="#process">How it works</a></li>
-        <li><a href="#about">About</a></li>
+        <li><a href="#gaps">Why</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#offer">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
       </ul>
       <a class="pill pill-outline" style="color:var(--on-char);border-color:rgba(244,242,240,.55)" href="#book">Book a call</a>
     </div>
@@ -563,12 +407,12 @@
       <canvas id="hero-dots" aria-hidden="true"></canvas>
       <div class="frame">
         <div class="hero-copy">
-          <p class="kicker">AI consulting &amp; automation for service businesses</p>
-          <h1>Growth requires<br><span class="cmd">/skills<span class="caret" aria-hidden="true"></span></span></h1>
-          <p class="lede">wolfgrey.ai is an AI enablement firm. We give service businesses the AI skills to win more work and spend less time on busywork.</p>
+          <p class="kicker">Agent Ready websites for businesses doing $1M+ a year</p>
+          <h1>Make your site<br>ready for <span class="cmd">/agents<span class="caret" aria-hidden="true"></span></span></h1>
+          <p class="lede">Your next customer may send an AI assistant to find a business like yours. We make your website one it can find, understand and book, in four weeks, done for you.</p>
           <div class="hero-actions">
             <a class="pill pill-red" href="#book">Book a call</a>
-            <a class="text-link" href="#skills">See the skills <svg class="i"><use href="#i-chev"/></svg></a>
+            <a class="text-link" href="/agent-ready/#scan">Scan your site free <svg class="i"><use href="#i-chev"/></svg></a>
           </div>
         </div>
         <div class="hero-art"></div>
@@ -579,213 +423,135 @@
       <div class="frame">
         <div class="cell audience">
           <p class="big">
-            <span>AI for</span>
+            <span>Agent Ready for</span>
             <span class="rotator" aria-hidden="true"><span class="word">realtors</span></span>
-            <span class="sr-only">realtors, electricians, landscapers, accountants, plumbers, HVAC contractors, roofers, law firms, dentists, insurance agents, mortgage brokers, property managers, financial advisors, med spas, chiropractors, architects, interior designers, home builders, cleaning companies, auto repair shops, veterinarians, salons, physical therapists, and marketing agencies</span>
+            <span class="sr-only">realtors, electricians, landscapers, accountants, plumbers, HVAC contractors, roofers, law firms, dentists, insurance agents, mortgage brokers, property managers, financial advisors, med spas, chiropractors, architects, interior designers, home builders, cleaning companies, auto repair shops, veterinarians, salons, physical therapists and marketing agencies</span>
           </p>
-          <small>Built for small and midsize service businesses ready to invest in AI.</small>
+          <small>For service businesses that sell through their website, where one missed lead is real money.</small>
         </div>
       </div>
     </section>
 
-    <section class="light" id="skills">
+    <section class="light" id="gaps">
       <div class="frame split">
         <div>
           <div class="split-head sticky">
-            <h2>Four skills. One partner.</h2>
-            <p class="lede">Start with the one that hurts most. We plan it, build it, and keep it running, then add the next skill when you're ready.</p>
-            <a class="pill pill-outline" href="#book">Book a call</a>
+            <h2>Agents don&rsquo;t browse. They read, then act.</h2>
+            <p class="lede">An assistant fetches a page, looks for facts it can trust and tries to finish a task. When it can&rsquo;t, it moves on to a business it can understand, and your customer never sees your name. These are the gaps we see most.</p>
+            <a class="pill pill-outline" href="/agent-ready/#scan">Scan your site free</a>
           </div>
         </div>
         <div>
           <article class="feature">
-            <div class="icon-box"><svg class="i"><use href="#i-sliders"/></svg></div>
-            <h3><code>/implement</code> AI consulting &amp; implementation</h3>
-            <p>We find where AI saves your team real hours, then build it into the tools you already use.</p>
-            <ul class="tags"><li>AI audit and roadmap</li><li>Workflow automation</li><li>CRM and inbox integrations</li><li>Team training</li></ul>
+            <div class="icon-box"><svg class="i"><use href="#i-search"/></svg></div>
+            <h3><code>/find</code> It can&rsquo;t reach you</h3>
+            <p>Crawl errors, slow pages and default robots rules that shut AI crawlers out of the pages that matter.</p>
+            <ul class="tags"><li>Crawler access</li><li>Sitemap</li><li>Page speed</li><li>Robots rules</li></ul>
           </article>
           <article class="feature">
-            <div class="icon-box"><svg class="i"><use href="#i-grow"/></svg></div>
-            <h3><code>/grow</code> AI growth strategies</h3>
-            <p>Lead generation, follow-up and outreach that run every day, not just when someone remembers.</p>
-            <ul class="tags"><li>Lead capture and instant alerts</li><li>Prospect lists</li><li>Outbound sequences</li><li>Landing pages</li></ul>
+            <div class="icon-box"><svg class="i"><use href="#i-agent"/></svg></div>
+            <h3><code>/understand</code> It can&rsquo;t answer for you</h3>
+            <p>Services, prices and hours locked in images or PDFs, or contradicting each other from page to page.</p>
+            <ul class="tags"><li>Structured data</li><li>Plain-answer pages</li><li>Consistent details</li><li>FAQs</li></ul>
           </article>
           <article class="feature">
-            <div class="icon-box"><svg class="i"><use href="#i-blocks"/></svg></div>
-            <h3><code>/build</code> Custom tooling for teams</h3>
-            <p>Internal tools shaped around how your team actually works, so nobody fights a spreadsheet again.</p>
-            <ul class="tags"><li>Quoting and pricing tools</li><li>Dashboards</li><li>Document processing</li><li>AI assistants that know your business</li></ul>
-          </article>
-          <article class="feature">
-            <div class="icon-box"><svg class="i"><use href="#i-post"/></svg></div>
-            <h3><code>/distribute</code> Social presence</h3>
-            <p>Curated thought leadership for LinkedIn and X. Drafted by AI, written in your voice, approved by you.</p>
-            <ul class="tags"><li>Voice and topic strategy</li><li>Weekly drafts</li><li>Approval workflow</li><li>Scheduling</li></ul>
+            <div class="icon-box"><svg class="i"><use href="#i-cal"/></svg></div>
+            <h3><code>/act</code> It can&rsquo;t book you</h3>
+            <p>Quote, booking and contact forms an agent can&rsquo;t complete: unlabeled fields, dead ends or a bot wall in front of a paying customer.</p>
+            <ul class="tags"><li>Booking</li><li>Quote requests</li><li>Contact paths</li><li>Business summary for agents</li></ul>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="dark" id="system" aria-labelledby="system-h">
+    <section class="dark" id="how" aria-labelledby="how-h">
       <div class="frame">
         <div class="section-head">
-          <h2 id="system-h">Every skill runs on the tools you already use.</h2>
+          <h2 id="how-h">One call, three weeks of build, proof in week four.</h2>
+          <a class="pill pill-outline" href="#book">Book a call</a>
         </div>
-        <figure class="sys" id="sys">
-          <div class="sys-top"><span class="sys-fig">Fig 0.1</span><span>System</span></div>
-          <div class="sys-stage">
-            <svg class="sm-svg" viewBox="0 0 1000 530" role="img" aria-label="Your tools (inbox, CRM, calendar, phone) feed wolfgrey, which reads, decides and acts, then delivers four skills: /implement, /grow, /build and /distribute. Live work runs every day and we tune it each week.">
-            <defs><radialGradient id="sm-fade" cx="50%" cy="48%" r="62%"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="wolf-mask"><image href="/wolf-mark-white.png" x="-44" y="-50" width="88" height="100"/></mask><mask id="sm-mask"><rect width="1000" height="530" fill="url(#sm-fade)"/></mask></defs>
-            <g mask="url(#sm-mask)"><path class="sm-floor" d="M-600 -600H600M-600 -600V600M-600 -576H600M-576 -600V600M-600 -552H600M-552 -600V600M-600 -528H600M-528 -600V600M-600 -504H600M-504 -600V600M-600 -480H600M-480 -600V600M-600 -456H600M-456 -600V600M-600 -432H600M-432 -600V600M-600 -408H600M-408 -600V600M-600 -384H600M-384 -600V600M-600 -360H600M-360 -600V600M-600 -336H600M-336 -600V600M-600 -312H600M-312 -600V600M-600 -288H600M-288 -600V600M-600 -264H600M-264 -600V600M-600 -240H600M-240 -600V600M-600 -216H600M-216 -600V600M-600 -192H600M-192 -600V600M-600 -168H600M-168 -600V600M-600 -144H600M-144 -600V600M-600 -120H600M-120 -600V600M-600 -96H600M-96 -600V600M-600 -72H600M-72 -600V600M-600 -48H600M-48 -600V600M-600 -24H600M-24 -600V600M-600 0H600M0 -600V600M-600 24H600M24 -600V600M-600 48H600M48 -600V600M-600 72H600M72 -600V600M-600 96H600M96 -600V600M-600 120H600M120 -600V600M-600 144H600M144 -600V600M-600 168H600M168 -600V600M-600 192H600M192 -600V600M-600 216H600M216 -600V600M-600 240H600M240 -600V600M-600 264H600M264 -600V600M-600 288H600M288 -600V600M-600 312H600M312 -600V600M-600 336H600M336 -600V600M-600 360H600M360 -600V600M-600 384H600M384 -600V600M-600 408H600M408 -600V600M-600 432H600M432 -600V600M-600 456H600M456 -600V600M-600 480H600M480 -600V600M-600 504H600M504 -600V600M-600 528H600M528 -600V600M-600 552H600M552 -600V600M-600 576H600M576 -600V600M-600 600H600M600 -600V600" transform="matrix(0.8660254 -0.5 0.8660254 0.5 500 250)" vector-effect="non-scaling-stroke"/></g>
-            <g class="sm-traces">
-            <path class="sm-trace" data-a="t0" data-b="core" pathLength="1" style="--i:0" d="M270 150H312C360 150 360 215 408 215H436"/>
-            <path class="sm-trace" data-a="t1" data-b="core" pathLength="1" style="--i:1" d="M270 220H312C360 220 360 225 408 225H436"/>
-            <path class="sm-trace" data-a="t2" data-b="core" pathLength="1" style="--i:2" d="M270 290H312C360 290 360 235 408 235H436"/>
-            <path class="sm-trace" data-a="t3" data-b="core" pathLength="1" style="--i:3" d="M270 360H312C360 360 360 245 408 245H436"/>
-            <path class="sm-trace" data-a="core" data-b="s0" pathLength="1" style="--i:4" d="M564 215H592C640 215 640 150 688 150H730"/>
-            <path class="sm-trace" data-a="core" data-b="s1" pathLength="1" style="--i:5" d="M564 225H592C640 225 640 220 688 220H730"/>
-            <path class="sm-trace" data-a="core" data-b="s2" pathLength="1" style="--i:6" d="M564 235H592C640 235 640 290 688 290H730"/>
-            <path class="sm-trace" data-a="core" data-b="s3" pathLength="1" style="--i:7" d="M564 245H592C640 245 640 360 688 360H730"/>
-            <path class="sm-lane" data-a="core" data-b="run" d="M488 326V398"/>
-            <path class="sm-lane sm-up" data-a="run" data-b="core" d="M512 398V326"/>
-            <path class="sm-arrow" d="M484 390l4 7 4-7M508 334l4-7 4 7"/>
-            </g><g class="sm-pkts"></g>
-            <text class="sm-head" x="250" y="104" text-anchor="middle">Your tools</text>
-            <g class="sm-part" data-part="t0" data-desc="Inbox · Every enquiry read and routed"><rect class="sm-hit" x="120" y="116" width="175" height="68"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 158)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M211.0 150v8M289.0 150v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 150)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 150)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M222.1 147v3M277.9 147v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 147)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-inbox" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 147)"/><text class="sm-name" x="196" y="155" text-anchor="end">Inbox</text></g>
-            <g class="sm-part" data-part="t1" data-desc="CRM · Contacts and deals kept current"><rect class="sm-hit" x="120" y="186" width="175" height="68"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 228)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M211.0 220v8M289.0 220v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 220)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 220)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M222.1 217v3M277.9 217v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 217)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-crm" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 217)"/><text class="sm-name" x="196" y="225" text-anchor="end">CRM</text></g>
-            <g class="sm-part" data-part="t2" data-desc="Calendar · Calls booked without the back-and-forth"><rect class="sm-hit" x="120" y="256" width="175" height="68"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 298)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M211.0 290v8M289.0 290v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 290)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 290)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M222.1 287v3M277.9 287v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 287)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-cal" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 287)"/><text class="sm-name" x="196" y="295" text-anchor="end">Calendar</text></g>
-            <g class="sm-part" data-part="t3" data-desc="Phone · Missed calls answered by text"><rect class="sm-hit" x="120" y="326" width="175" height="68"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 368)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M211.0 360v8M289.0 360v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 360)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 360)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M222.1 357v3M277.9 357v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 357)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-phone" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 250 357)"/><text class="sm-name" x="196" y="365" text-anchor="end">Phone</text><text class="sm-sub" x="196" y="386" text-anchor="end">and more</text></g>
-            <text class="sm-head" x="750" y="104" text-anchor="middle">Skills</text>
-            <g class="sm-part" data-part="s0" data-desc="/implement · Fewer hours on admin"><rect class="sm-hit" x="705" y="116" width="290" height="68"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 158)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M711.0 150v8M789.0 150v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 150)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 150)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M722.1 147v3M777.9 147v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 147)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-sliders" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 147)"/><text class="sm-cmd" x="804" y="148"><tspan class="sm-slash">/</tspan>implement</text><text class="sm-sub" x="804" y="167">Fewer hours on admin</text></g>
-            <g class="sm-part" data-part="s1" data-desc="/grow · More booked calls"><rect class="sm-hit" x="705" y="186" width="290" height="68"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 228)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M711.0 220v8M789.0 220v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 220)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 220)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M722.1 217v3M777.9 217v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 217)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-grow" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 217)"/><text class="sm-cmd" x="804" y="218"><tspan class="sm-slash">/</tspan>grow</text><text class="sm-sub" x="804" y="237">More booked calls</text></g>
-            <g class="sm-part" data-part="s2" data-desc="/build · Tools shaped to your team"><rect class="sm-hit" x="705" y="256" width="290" height="68"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 298)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M711.0 290v8M789.0 290v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 290)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 290)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M722.1 287v3M777.9 287v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 287)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-blocks" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 287)"/><text class="sm-cmd" x="804" y="288"><tspan class="sm-slash">/</tspan>build</text><text class="sm-sub" x="804" y="307">Tools shaped to your team</text></g>
-            <g class="sm-part" data-part="s3" data-desc="/distribute · Your voice on LinkedIn and X"><rect class="sm-hit" x="705" y="326" width="290" height="68"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 368)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M711.0 360v8M789.0 360v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 360)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 360)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M722.1 357v3M777.9 357v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 357)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-post" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 750 357)"/><text class="sm-cmd" x="804" y="358"><tspan class="sm-slash">/</tspan>distribute</text><text class="sm-sub" x="804" y="377">Your voice on LinkedIn and X</text></g>
-            <g class="sm-part" data-part="core" data-desc="wolfgrey · Reads what comes in, decides what to do, and does it"><rect class="sm-hit" x="370" y="140" width="260" height="190"/><rect class="sm-slab" x="-80" y="-80" width="160" height="160" rx="10" transform="matrix(0.8660254 -0.5 0.8660254 0.5 500 244)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M366.5 230v14M633.5 230v14" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-80" y="-80" width="160" height="160" rx="10" transform="matrix(0.8660254 -0.5 0.8660254 0.5 500 230)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-62" y="-62" width="124" height="124" rx="7" transform="matrix(0.8660254 -0.5 0.8660254 0.5 500 230)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M396.2 225v5M603.8 225v5" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-62" y="-62" width="124" height="124" rx="7" transform="matrix(0.8660254 -0.5 0.8660254 0.5 500 225)" vector-effect="non-scaling-stroke"/><g class="sm-mark" transform="matrix(0.8660254 -0.5 0.8660254 0.5 500 225)"><rect id="wolf-decal" x="-44" y="-50" width="88" height="100" mask="url(#wolf-mask)"/></g></g>
-            <text class="sm-title" x="500" y="50" text-anchor="middle">wolfgrey</text>
-            <text class="sm-head" x="500" y="78" text-anchor="middle">Reads · Decides · Acts</text>
-            <g class="sm-part" data-part="run" data-desc="Running for you · Live every day, tuned by us every week"><rect class="sm-hit" x="400" y="390" width="400" height="130"/><rect class="sm-slab" x="-48" y="-48" width="96" height="96" rx="8" transform="matrix(0.8660254 -0.5 0.8660254 0.5 500 460)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M420.9 448v12M579.1 448v12" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-48" y="-48" width="96" height="96" rx="8" transform="matrix(0.8660254 -0.5 0.8660254 0.5 500 448)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-36" y="-36" width="72" height="72" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 500 448)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M440.2 444v4M559.8 444v4" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-36" y="-36" width="72" height="72" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 500 444)" vector-effect="non-scaling-stroke"/><g class="sm-log" transform="matrix(0.8660254 -0.5 0.8660254 0.5 500 444)"><rect class="sm-box" x="-22" y="-18" width="6" height="6" rx="1"/><path class="sm-row" d="M-11 -15H18"/><rect class="sm-box" x="-22" y="-8" width="6" height="6" rx="1"/><path class="sm-row" d="M-11 -5H8"/><rect class="sm-box" x="-22" y="2" width="6" height="6" rx="1"/><path class="sm-row" d="M-11 5H18"/><rect class="sm-box" x="-22" y="12" width="6" height="6" rx="1"/><path class="sm-row" d="M-11 15H8"/></g><circle class="sm-live" cx="630" cy="430" r="4"/><text class="sm-name sm-strong" x="644" y="436">Running for you</text><text class="sm-fn" x="630" y="466">Answers every lead</text><text class="sm-fn" x="630" y="490">Logs every job</text><text class="sm-fn" x="630" y="514">Reports each week</text></g>
-            <text class="sm-head" x="474" y="366" text-anchor="end">Live work</text>
-            <text class="sm-head" x="526" y="366">Weekly tuning</text>
-            </svg>
-            <ol class="sys-list">
-              <li class="sys-node">
-                <p class="sys-head">Your tools</p>
-                <ul class="sys-chips">
-                  <li><svg class="i"><use href="#i-inbox"/></svg>Inbox</li>
-                  <li><svg class="i"><use href="#i-crm"/></svg>CRM</li>
-                  <li><svg class="i"><use href="#i-cal"/></svg>Calendar</li>
-                  <li><svg class="i"><use href="#i-phone"/></svg>Phone</li>
-                  <li class="sys-more">and more</li>
-                </ul>
-              </li>
-              <li class="sys-node sys-core">
-                <p class="sys-title">wolfgrey</p>
-                <p class="sys-head">Reads · Decides · Acts</p>
-              </li>
-              <li class="sys-node">
-                <p class="sys-head">Skills</p>
-                <ul class="sys-rows">
-                  <li><code><span>/</span>implement</code>Fewer hours on admin</li>
-                  <li><code><span>/</span>grow</code>More booked calls</li>
-                  <li><code><span>/</span>build</code>Tools shaped to your team</li>
-                  <li><code><span>/</span>distribute</code>Your voice on LinkedIn and X</li>
-                </ul>
-              </li>
-              <li class="sys-node">
-                <p class="sys-head"><i class="sys-dot"></i>Running for you</p>
-                <p class="sys-sub">Answers every lead · Logs every job · Reports each week</p>
-              </li>
-            </ol>
-          </div>
-          <div class="sys-foot"><span id="sys-desc">Hover a part</span><span>Illustrative</span></div>
-        </figure>
-      </div>
-    </section>
-
-    <section class="dark band-rule" id="process">
-      <div class="frame">
-        <div class="section-head">
-          <h2>From first call to AI that runs on its own.</h2>
-        </div>
-        <div class="phases" id="phases">
-          <div class="phase-list" role="tablist" aria-label="How it works">
-            <button class="phase" role="tab" id="tab-0" aria-controls="dia-0" aria-selected="true">
-              <span class="phase-top"><svg class="i"><use href="#i-search"/></svg>Assess<span class="step">01</span></span>
-              <span class="phase-body"><p>We learn how your business runs and where time and revenue leak. You get a clear plan with the highest-return places to start.</p></span>
-              <span class="phase-bar"><i></i></span>
-            </button>
-            <button class="phase" role="tab" id="tab-1" aria-controls="dia-1" aria-selected="false">
-              <span class="phase-top"><svg class="i"><use href="#i-blocks"/></svg>Build<span class="step">02</span></span>
-              <span class="phase-body"><p>We build AI agents and connect them to the tools you already use. You see each piece working as it ships.</p></span>
-              <span class="phase-bar"><i></i></span>
-            </button>
-            <button class="phase" role="tab" id="tab-2" aria-controls="dia-2" aria-selected="false">
-              <span class="phase-top"><svg class="i"><use href="#i-loop"/></svg>Run<span class="step">03</span></span>
-              <span class="phase-body"><p>Your agents work every day. We keep them running, measure what they do, and add the next skill when you're ready.</p></span>
-              <span class="phase-bar"><i></i></span>
-            </button>
-          </div>
-
-          <div class="stage">
-            <!-- Assess: check each tool in turn, then the plan fills in -->
-            <div class="diagram on" id="dia-0" role="tabpanel" aria-labelledby="tab-0">
-              <svg viewBox="0 0 520 330" aria-hidden="true"><defs><radialGradient id="dg-fade" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="dg-mask"><rect width="520" height="330" fill="url(#dg-fade)"/></mask></defs><g mask="url(#dg-mask)"><path class="sm-floor" d="M-400 -400H400M-400 -400V400M-400 -376H400M-376 -400V400M-400 -352H400M-352 -400V400M-400 -328H400M-328 -400V400M-400 -304H400M-304 -400V400M-400 -280H400M-280 -400V400M-400 -256H400M-256 -400V400M-400 -232H400M-232 -400V400M-400 -208H400M-208 -400V400M-400 -184H400M-184 -400V400M-400 -160H400M-160 -400V400M-400 -136H400M-136 -400V400M-400 -112H400M-112 -400V400M-400 -88H400M-88 -400V400M-400 -64H400M-64 -400V400M-400 -40H400M-40 -400V400M-400 -16H400M-16 -400V400M-400 8H400M8 -400V400M-400 32H400M32 -400V400M-400 56H400M56 -400V400M-400 80H400M80 -400V400M-400 104H400M104 -400V400M-400 128H400M128 -400V400M-400 152H400M152 -400V400M-400 176H400M176 -400V400M-400 200H400M200 -400V400M-400 224H400M224 -400V400M-400 248H400M248 -400V400M-400 272H400M272 -400V400M-400 296H400M296 -400V400M-400 320H400M320 -400V400M-400 344H400M344 -400V400M-400 368H400M368 -400V400M-400 392H400M392 -400V400" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 165)" vector-effect="non-scaling-stroke"/></g><g class="t"><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 60 68)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M21.0 60v8M99.0 60v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 60 60)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 60 60)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M32.1 57v3M87.9 57v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 60 57)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-inbox" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 60 57)"/><text class="d-label" x="60" y="114">Inbox</text></g><g class="t"><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 160 68)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M121.0 60v8M199.0 60v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 160 60)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 160 60)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M132.1 57v3M187.9 57v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 160 57)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-crm" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 160 57)"/><text class="d-label" x="160" y="114">CRM</text></g><g class="t"><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 68)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M221.0 60v8M299.0 60v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 60)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 60)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M232.1 57v3M287.9 57v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 57)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-cal" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 57)"/><text class="d-label" x="260" y="114">Calendar</text></g><g class="t"><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 360 68)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M321.0 60v8M399.0 60v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 360 60)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 360 60)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M332.1 57v3M387.9 57v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 360 57)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-sheet" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 360 57)"/><text class="d-label" x="360" y="114">Sheets</text></g><g class="t"><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 460 68)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M421.0 60v8M499.0 60v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 460 60)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 460 60)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M432.1 57v3M487.9 57v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 460 57)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-phone" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 460 57)"/><text class="d-label" x="460" y="114">Phone</text></g><path class="d-line d-flow fade wire" d="M260 124C260 165 170 160 170 200"/><g class="card"><rect class="sm-slab" x="-50" y="-50" width="100" height="100" rx="8" transform="matrix(0.8660254 -0.5 0.8660254 0.5 170 250)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M87.5 240v10M252.5 240v10" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-50" y="-50" width="100" height="100" rx="8" transform="matrix(0.8660254 -0.5 0.8660254 0.5 170 240)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-38" y="-38" width="76" height="76" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 170 240)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M106.7 236v4M233.3 236v4" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-38" y="-38" width="76" height="76" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 170 236)" vector-effect="non-scaling-stroke"/><g transform="matrix(0.8660254 -0.5 0.8660254 0.5 170 236)"><rect class="sm-box" x="-26" y="-17" width="6" height="6" rx="1"/><path class="sm-row" d="M-15 -14H22"/><rect class="sm-box" x="-26" y="-3" width="6" height="6" rx="1"/><path class="sm-row" d="M-15 0H12"/><rect class="sm-box" x="-26" y="11" width="6" height="6" rx="1"/><path class="sm-row" d="M-15 14H22"/></g></g><text class="d-text" x="280" y="200" font-weight="500">Your AI plan</text><g class="fade row"><rect class="sm-box on" x="-26" y="-17" width="6" height="6" rx="1" transform="matrix(0.8660254 -0.5 0.8660254 0.5 170 236)"/><use href="#i-check" x="280" y="217" width="18" height="18" fill="none" stroke="#FF4D4D" stroke-width="1.8"/><text class="d-text d-dim" x="306" y="231">Answer every lead in minutes</text></g><g class="fade row"><rect class="sm-box on" x="-26" y="-3" width="6" height="6" rx="1" transform="matrix(0.8660254 -0.5 0.8660254 0.5 170 236)"/><use href="#i-check" x="280" y="247" width="18" height="18" fill="none" stroke="#FF4D4D" stroke-width="1.8"/><text class="d-text d-dim" x="306" y="261">Automate quote follow-ups</text></g><g class="fade row"><rect class="sm-box on" x="-26" y="11" width="6" height="6" rx="1" transform="matrix(0.8660254 -0.5 0.8660254 0.5 170 236)"/><use href="#i-check" x="280" y="277" width="18" height="18" fill="none" stroke="#FF4D4D" stroke-width="1.8"/><text class="d-text d-dim" x="306" y="291">Weekly report on autopilot</text></g></svg>
-            </div>
-
-            <!-- Build: wires connect each tool, then the agents come online -->
-            <div class="diagram" id="dia-1" role="tabpanel" aria-labelledby="tab-1">
-              <svg viewBox="0 0 520 330" aria-hidden="true"><g mask="url(#dg-mask)"><path class="sm-floor" d="M-400 -400H400M-400 -400V400M-400 -376H400M-376 -400V400M-400 -352H400M-352 -400V400M-400 -328H400M-328 -400V400M-400 -304H400M-304 -400V400M-400 -280H400M-280 -400V400M-400 -256H400M-256 -400V400M-400 -232H400M-232 -400V400M-400 -208H400M-208 -400V400M-400 -184H400M-184 -400V400M-400 -160H400M-160 -400V400M-400 -136H400M-136 -400V400M-400 -112H400M-112 -400V400M-400 -88H400M-88 -400V400M-400 -64H400M-64 -400V400M-400 -40H400M-40 -400V400M-400 -16H400M-16 -400V400M-400 8H400M8 -400V400M-400 32H400M32 -400V400M-400 56H400M56 -400V400M-400 80H400M80 -400V400M-400 104H400M104 -400V400M-400 128H400M128 -400V400M-400 152H400M152 -400V400M-400 176H400M176 -400V400M-400 200H400M200 -400V400M-400 224H400M224 -400V400M-400 248H400M248 -400V400M-400 272H400M272 -400V400M-400 296H400M296 -400V400M-400 320H400M320 -400V400M-400 344H400M344 -400V400M-400 368H400M368 -400V400M-400 392H400M392 -400V400" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 165)" vector-effect="non-scaling-stroke"/></g><g class="t"><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 60 68)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M21.0 60v8M99.0 60v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 60 60)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 60 60)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M32.1 57v3M87.9 57v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 60 57)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-inbox" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 60 57)"/><text class="d-label" x="60" y="114">Inbox</text></g><g class="t"><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 160 68)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M121.0 60v8M199.0 60v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 160 60)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 160 60)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M132.1 57v3M187.9 57v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 160 57)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-crm" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 160 57)"/><text class="d-label" x="160" y="114">CRM</text></g><g class="t"><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 68)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M221.0 60v8M299.0 60v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 60)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 60)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M232.1 57v3M287.9 57v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 57)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-cal" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 57)"/><text class="d-label" x="260" y="114">Calendar</text></g><g class="t"><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 360 68)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M321.0 60v8M399.0 60v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 360 60)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 360 60)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M332.1 57v3M387.9 57v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 360 57)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-sheet" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 360 57)"/><text class="d-label" x="360" y="114">Sheets</text></g><g class="t"><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 460 68)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M421.0 60v8M499.0 60v8" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-24" y="-24" width="48" height="48" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 460 60)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 460 60)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M432.1 57v3M487.9 57v3" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-17" y="-17" width="34" height="34" rx="3" transform="matrix(0.8660254 -0.5 0.8660254 0.5 460 57)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-phone" x="-9" y="-9" width="18" height="18" transform="matrix(0.8660254 -0.5 0.8660254 0.5 460 57)"/><text class="d-label" x="460" y="114">Phone</text></g><path class="d-line d-flow fade wire" d="M60 124C60 168 260 156 260 200"/><path class="d-line d-flow fade wire" d="M160 124C160 168 260 156 260 200"/><path class="d-line d-flow fade wire" d="M260 124C260 168 260 156 260 200"/><path class="d-line d-flow fade wire" d="M360 124C360 168 260 156 260 200"/><path class="d-line d-flow fade wire" d="M460 124C460 168 260 156 260 200"/><g class="card"><rect class="sm-slab" x="-44" y="-44" width="88" height="88" rx="7" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 236)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M187.3 226v10M332.7 226v10" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-44" y="-44" width="88" height="88" rx="7" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 226)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-33" y="-33" width="66" height="66" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 226)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M205.4 222v4M314.6 222v4" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-33" y="-33" width="66" height="66" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 222)" vector-effect="non-scaling-stroke"/><use class="wolf-use" href="#wolf-decal" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 222) scale(.56)"/></g><g class="fade row"><use href="#i-check" x="164" y="300" width="20" height="20" fill="none" stroke="#FF4D4D" stroke-width="1.8"/></g><text class="d-text" x="192" y="315">wolfgrey agents, connected</text></svg>
-            </div>
-
-            <!-- Run: the agent works; status updates stream in -->
-            <div class="diagram" id="dia-2" role="tabpanel" aria-labelledby="tab-2">
-              <svg viewBox="0 0 520 330" aria-hidden="true"><g mask="url(#dg-mask)"><path class="sm-floor" d="M-400 -400H400M-400 -400V400M-400 -376H400M-376 -400V400M-400 -352H400M-352 -400V400M-400 -328H400M-328 -400V400M-400 -304H400M-304 -400V400M-400 -280H400M-280 -400V400M-400 -256H400M-256 -400V400M-400 -232H400M-232 -400V400M-400 -208H400M-208 -400V400M-400 -184H400M-184 -400V400M-400 -160H400M-160 -400V400M-400 -136H400M-136 -400V400M-400 -112H400M-112 -400V400M-400 -88H400M-88 -400V400M-400 -64H400M-64 -400V400M-400 -40H400M-40 -400V400M-400 -16H400M-16 -400V400M-400 8H400M8 -400V400M-400 32H400M32 -400V400M-400 56H400M56 -400V400M-400 80H400M80 -400V400M-400 104H400M104 -400V400M-400 128H400M128 -400V400M-400 152H400M152 -400V400M-400 176H400M176 -400V400M-400 200H400M200 -400V400M-400 224H400M224 -400V400M-400 248H400M248 -400V400M-400 272H400M272 -400V400M-400 296H400M296 -400V400M-400 320H400M320 -400V400M-400 344H400M344 -400V400M-400 368H400M368 -400V400M-400 392H400M392 -400V400" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 165)" vector-effect="non-scaling-stroke"/></g><path class="d-line d-flow" d="M260 0V70"/><path class="d-line d-flow" d="M260 140V178"/><g class="ring"><rect class="ring-plate" x="-46" y="-46" width="92" height="92" rx="9" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 96)" vector-effect="non-scaling-stroke"/></g><g class="agent"><rect class="sm-slab" x="-36" y="-36" width="72" height="72" rx="6" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 106)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M200.7 96v10M319.3 96v10" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-36" y="-36" width="72" height="72" rx="6" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 96)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-26" y="-26" width="52" height="52" rx="4" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 96)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M217.0 92v4M303.0 92v4" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-26" y="-26" width="52" height="52" rx="4" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 92)" vector-effect="non-scaling-stroke"/><use class="sm-glyph" href="#i-agent" x="-12" y="-12" width="24" height="24" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 92)"/></g><g><rect class="sm-slab" x="-40" y="-40" width="80" height="80" rx="7" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 216)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M194.3 206v10M325.7 206v10" vector-effect="non-scaling-stroke"/><rect class="sm-slab" x="-40" y="-40" width="80" height="80" rx="7" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 206)" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-30" y="-30" width="60" height="60" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 206)" vector-effect="non-scaling-stroke"/><path class="sm-edge" d="M210.6 202v4M309.4 202v4" vector-effect="non-scaling-stroke"/><rect class="sm-plate" x="-30" y="-30" width="60" height="60" rx="5" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 202)" vector-effect="non-scaling-stroke"/><g class="run-log" transform="matrix(0.8660254 -0.5 0.8660254 0.5 260 202)"><rect class="sm-box" x="-26" y="-18" width="6" height="6" rx="1"/><path class="sm-row" d="M-15 -15H22"/><rect class="sm-box" x="-26" y="-8" width="6" height="6" rx="1"/><path class="sm-row" d="M-15 -5H12"/><rect class="sm-box" x="-26" y="2" width="6" height="6" rx="1"/><path class="sm-row" d="M-15 5H22"/><rect class="sm-box" x="-26" y="12" width="6" height="6" rx="1"/><path class="sm-row" d="M-15 15H12"/></g></g><circle cx="236" cy="286" r="3.5" fill="#FF4D4D"/><text class="d-text" x="246" y="291" font-weight="500">Agent</text><text class="d-text d-dim ticker" id="ticker" x="260" y="314" text-anchor="middle">New lead answered</text></svg>
-            </div>
-
-            <span class="tag" id="stage-tag">Step 1 of 3</span>
-          </div>
-        </div>
+        <ol class="steps">
+          <li data-step>
+            <span class="step-n">01</span>
+            <span class="when">Start here</span>
+            <h3>30-minute call</h3>
+            <p>We walk through your site the way an agent reads it and show you exactly what the build fixes.</p>
+          </li>
+          <li data-step>
+            <span class="step-n">02</span>
+            <span class="when">Weeks 1 to 3</span>
+            <h3>We build it</h3>
+            <p>Find, understand and act work on your live site. You grant access once and approve wording once.</p>
+          </li>
+          <li data-step>
+            <span class="step-n">03</span>
+            <span class="when">Week 4</span>
+            <h3>We prove it</h3>
+            <p>We rerun the same checks and an agent attempts every quote, booking and contact path. You get the before and after.</p>
+          </li>
+          <li data-step>
+            <span class="step-n">04</span>
+            <span class="when">Every month</span>
+            <h3>We keep it current</h3>
+            <p>Rescans, AI visibility reports and updates as the assistants and standards change.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
     <section class="dark band-rule">
       <div class="frame">
         <div class="section-head">
-          <h2>Most businesses try AI for months and get nowhere.</h2>
-          <a class="pill pill-outline" href="#book">Book a call</a>
+          <h2>Built for people. Now read by agents.</h2>
         </div>
         <div class="compare">
           <div>
-            <h3>Doing it yourself</h3>
+            <h3>Most sites today</h3>
             <ul>
-              <li>A dozen tools on trial, none connected</li>
-              <li>Prompts that live in one person's head</li>
-              <li>Hours lost to setup instead of customers</li>
-              <li>Hard to tell what's actually working</li>
+              <li>Services and prices buried in images and PDFs</li>
+              <li>Hours and service areas that don&rsquo;t match</li>
+              <li>Forms an agent gives up on halfway</li>
+              <li>No idea what assistants say about you</li>
             </ul>
           </div>
           <div>
-            <h3>With wolfgrey</h3>
+            <h3>Agent Ready</h3>
             <ul>
-              <li>A plan built around how you make money</li>
-              <li>AI connected to the tools you already use</li>
-              <li>Your team trained, nothing to babysit</li>
-              <li>Ongoing support as your business grows</li>
+              <li>Every key page reachable by search and AI crawlers</li>
+              <li>Services, prices, hours and area as structured data</li>
+              <li>Quote, booking and contact paths an agent can finish</li>
+              <li>A monthly report on how assistants see you</li>
             </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="light" id="about">
+    <section class="light" id="offer" aria-labelledby="offer-h">
       <div class="frame split">
-        <div class="split-head">
-          <h2>An AI enablement firm.</h2>
+        <div>
+          <div class="split-head">
+            <h2 id="offer-h">What the build includes.</h2>
+            <p class="lede">You keep the site you have. We rebuild what sits underneath it.</p>
+          </div>
+          <ul class="incl">
+            <li><svg class="i"><use href="#i-check"/></svg>Search engines and AI crawlers can reach every page that matters</li>
+            <li><svg class="i"><use href="#i-check"/></svg>Structured data for your services, prices, hours, service area and FAQs</li>
+            <li><svg class="i"><use href="#i-check"/></svg>Key pages rewritten in plain answers an assistant can quote</li>
+            <li><svg class="i"><use href="#i-check"/></svg>Quote, booking and contact paths an agent can complete</li>
+            <li><svg class="i"><use href="#i-check"/></svg>A before-and-after scorecard in week four</li>
+          </ul>
         </div>
-        <div class="split-head about-copy">
-          <p class="big">wolfgrey.ai helps service businesses put AI to work: working systems your team uses every day, not slide decks about the future.</p>
-          <p>We're lean on purpose. A small team works alongside AI agents, using the same tools we set up for clients. That's how we move fast, and how we know what actually works before it reaches your business.</p>
-          <p>You don't need to be technical. You need to know where the work piles up. We handle the rest.</p>
+        <div class="price">
+          <div class="price-card">
+            <div class="price-row"><span><strong>Agent Ready website</strong>Built in three weeks, verified in week four</span><b>$7,500</b></div>
+            <div class="price-row"><span><strong>Maintenance</strong>From launch: rescans, reports, updates</span><b>$499<small>/month</small></b></div>
+          </div>
+          <p class="price-note">One build price and one monthly fee. Nothing to install, no new CRM, and we work with the tools you already use.</p>
+          <div class="actions">
+            <a class="pill pill-red" href="#book">Book a call</a>
+            <a class="text-link" href="/agent-ready/#scan">Or scan your site free <svg class="i"><use href="#i-chev"/></svg></a>
+          </div>
         </div>
       </div>
     </section>
@@ -797,24 +563,32 @@
         </div>
         <div class="faq">
           <details>
-            <summary>Do we need to be technical? <svg class="i"><use href="#i-plus"/></svg></summary>
-            <p>No. We do the technical work and explain everything in plain language. Your team just uses the result.</p>
+            <summary>What is an Agent Ready website? <svg class="i"><use href="#i-plus"/></svg></summary>
+            <p>A website an AI assistant or agent can find, understand and act on. It can reach your pages, state what you do, where and for how much, and finish a task such as booking a call or requesting a quote.</p>
           </details>
           <details>
-            <summary>What does it cost? <svg class="i"><use href="#i-plus"/></svg></summary>
-            <p>It depends on scope. Most engagements are a one-time build plus an optional monthly plan to keep things running and improving. You'll get a clear quote after our first call.</p>
+            <summary>Do we have to rebuild our site? <svg class="i"><use href="#i-plus"/></svg></summary>
+            <p>No. You keep the site you have. We rebuild what sits underneath it so search engines, answer engines and agents can all use it.</p>
           </details>
           <details>
-            <summary>What tools do you work with? <svg class="i"><use href="#i-plus"/></svg></summary>
-            <p>Whatever you already use: HubSpot, Microsoft 365, Google Workspace, Zoho, Notion, QuickBooks and more. When nothing off the shelf fits, we build it.</p>
+            <summary>Do you guarantee we&rsquo;ll show up in ChatGPT? <svg class="i"><use href="#i-plus"/></svg></summary>
+            <p>No. Nobody can promise placement in AI answers, and we won&rsquo;t. We commit to what we control: every key page reachable, structured data without errors, and every quote, booking and contact path completed by an agent in the week-four rescan. AI visibility we measure and report each month.</p>
           </details>
           <details>
-            <summary>Who writes our social posts? <svg class="i"><use href="#i-plus"/></svg></summary>
-            <p>AI drafts each post from your ideas, expertise and voice. We curate and refine them, and nothing is published until you approve it.</p>
+            <summary>What does maintenance cover? <svg class="i"><use href="#i-plus"/></svg></summary>
+            <p>Monthly rescans, an AI visibility report, and updates as the assistants and standards change, for $499 a month from launch.</p>
           </details>
           <details>
-            <summary>Where do we start? <svg class="i"><use href="#i-plus"/></svg></summary>
-            <p>Book a call. We'll talk through how your business runs and point to the first place AI can make a difference.</p>
+            <summary>How much of our time does it take? <svg class="i"><use href="#i-plus"/></svg></summary>
+            <p>Very little. You grant access once and approve customer-facing wording once. We do the rest.</p>
+          </details>
+          <details>
+            <summary>What happens after launch? <svg class="i"><use href="#i-plus"/></svg></summary>
+            <p>Most clients keep us on to keep the site Agent Ready. Some go further and have our agents handle lead follow-up, calls and booking. That starts with a $5,000 audit, credited in full toward the build.</p>
+          </details>
+          <details>
+            <summary>Can we see where our site stands first? <svg class="i"><use href="#i-plus"/></svg></summary>
+            <p>Yes. Run the free scan at <a href="/agent-ready/#scan">wolfgrey.ai/agent-ready</a>. It checks your site the way an agent would and takes under a minute.</p>
           </details>
         </div>
       </div>
@@ -823,8 +597,8 @@
     <section class="light band-rule" id="book" aria-labelledby="book-h">
       <div class="frame book-grid">
         <div class="book-head">
-          <h2 id="book-h">Book a call.</h2>
-          <p class="lede">Four quick questions so we come to the call prepared. We'll be in touch to set a time.</p>
+          <h2 id="book-h">Book a 30-minute call.</h2>
+          <p class="lede">Four quick questions so we come prepared. On the call we walk through your site the way an agent reads it and show you exactly what the build fixes.</p>
         </div>
         <div class="book-side">
             <form class="book-form" data-source="website" novalidate>
@@ -846,9 +620,9 @@
                 </div>
               </fieldset>
               <label class="field">
-                <span class="field-label"><span class="num">04</span>Where does the work pile up?</span>
-                <span class="field-hint">Your top three pain points. Be specific.</span>
-                <textarea name="pain_points" maxlength="1000" placeholder="Quotes take hours, leads go cold, invoices sit for weeks…" required></textarea>
+                <span class="field-label"><span class="num">04</span>Your website, and what it should bring in</span>
+                <span class="field-hint">Your URL, plus the calls, quotes or bookings you want more of.</span>
+                <textarea name="pain_points" maxlength="1000" placeholder="example.com: more booked consultations, fewer missed quote requests…" required></textarea>
               </label>
               <div class="book-trap" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
               <input type="hidden" name="source">
@@ -873,10 +647,13 @@
     <div class="frame">
       <div class="closing-cta">
         <div>
-          <h2>Add your first skill.</h2>
-          <p>Tell us where the work piles up. We'll show you what AI can take off your plate.</p>
+          <h2>See what agents see when they look at your business.</h2>
+          <p>$7,500 to build. $499 a month to keep it Agent Ready.</p>
         </div>
-        <a class="pill pill-red" href="#book">Book a call</a>
+        <div class="actions">
+          <a class="pill pill-red" href="#book">Book a call</a>
+          <a class="text-link" href="/agent-ready/#scan">Scan your site free <svg class="i"><use href="#i-chev"/></svg></a>
+        </div>
       </div>
       <div class="crew-space" role="img" aria-label="The wolfgrey team: raccoon, fox, wolf, bear and hawk, with a kitten"></div>
       <div class="foot">
@@ -1259,196 +1036,6 @@
       });
     }
 
-    /* ---------- How it works: phased tabs ---------- */
-    const phasesEl = document.getElementById('phases');
-    const tabs = [...phasesEl.querySelectorAll('.phase')];
-    const panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
-    const stageTag = document.getElementById('stage-tag');
-    let active = 0;
-
-    function select(n, user) {
-      active = n;
-      tabs.forEach((t, i) => { t.setAttribute('aria-selected', i === n); t.tabIndex = i === n ? 0 : -1; });
-      panels.forEach((p, i) => p.classList.toggle('on', i === n));
-      stageTag.textContent = `Step ${n + 1} of 3`;
-      play(n);
-      if (user) phasesEl.classList.add('paused');
-    }
-    tabs.forEach((t, i) => {
-      t.addEventListener('click', () => select(i, true));
-      t.querySelector('.phase-bar i').addEventListener('animationend', () => {
-        if (!phasesEl.classList.contains('paused')) select((i + 1) % tabs.length);
-      });
-      t.addEventListener('keydown', e => {
-        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
-          e.preventDefault();
-          const n = (i + (e.key === 'ArrowDown' ? 1 : tabs.length - 1)) % tabs.length;
-          select(n, true); tabs[n].focus();
-        }
-      });
-    });
-    if (reduceMotion) phasesEl.classList.add('paused');
-
-    // Only auto-advance while the section is on screen
-    new IntersectionObserver(([e]) => {
-      tabs.forEach(t => t.querySelector('.phase-bar i').style.animationPlayState = e.isIntersecting ? 'running' : 'paused');
-    }, { threshold: 0.3 }).observe(phasesEl);
-
-    // Step diagrams: each plays a short scripted sequence when shown
-    const ticker = document.getElementById('ticker');
-    const events = ['New lead answered', 'Estimate follow-up sent', 'Invoice reminder sent', 'LinkedIn post ready for approval', 'Weekly report delivered', 'Appointment booked'];
-    let timers = [];
-    const later = (fn, ms) => timers.push(setTimeout(fn, ms));
-    const timelines = [
-      p => { // Assess
-        const boxes = [...p.querySelectorAll('.t')];
-        boxes.forEach((b, i) => {
-          later(() => { b.classList.add('scan'); if (i) { boxes[i - 1].classList.replace('scan', 'done'); } }, 300 + i * 450);
-        });
-        const end = 300 + boxes.length * 450;
-        later(() => { boxes.at(-1).classList.replace('scan', 'done'); p.querySelector('.wire').classList.add('show'); p.querySelector('.card').classList.add('lit'); }, end);
-        p.querySelectorAll('.row').forEach((r, i) => later(() => r.classList.add('show'), end + 400 + i * 350));
-        return end + 400 + 3 * 350 + 2600;
-      },
-      p => { // Build
-        p.querySelectorAll('.t').forEach(b => b.classList.add('done'));
-        const wires = [...p.querySelectorAll('.wire')];
-        wires.forEach((w, i) => later(() => w.classList.add('show'), 300 + i * 220));
-        const end = 300 + wires.length * 220 + 200;
-        later(() => { p.querySelector('.card').classList.add('lit'); p.querySelector('.row').classList.add('show'); }, end);
-        return end + 3500;
-      },
-      p => { // Run
-        let ti = 0;
-        const log = [...p.querySelectorAll('.run-log .sm-box')];
-        const step = () => {
-          ticker.style.opacity = 0;
-          later(() => {
-            ti = (ti + 1) % events.length; ticker.textContent = events[ti]; ticker.style.opacity = 1;
-            log.forEach((b, i) => b.classList.toggle('on', i === ti % log.length));
-          }, 300);
-          later(step, 1800);
-        };
-        later(step, 1500);
-        return 0;
-      }
-    ];
-
-    function play(n) {
-      timers.forEach(clearTimeout); timers = [];
-      const p = panels[n];
-      p.querySelectorAll('.scan, .done, .lit, .show').forEach(el => el.classList.remove('scan', 'done', 'lit', 'show'));
-      if (reduceMotion) {
-        p.querySelectorAll('.t').forEach(b => b.classList.add('done'));
-        p.querySelectorAll('.fade').forEach(el => el.classList.add('show'));
-        p.querySelectorAll('.card').forEach(el => el.classList.add('lit'));
-        return;
-      }
-      const loop = timelines[n](p);
-      if (loop) later(() => play(n), loop);
-    }
-
-    select(0);
-
-    /* ---------- System map ---------- */
-    (() => {
-      const fig = document.getElementById('sys');
-      const svg = fig.querySelector('.sm-svg');
-      const parts = [...svg.querySelectorAll('.sm-part')];
-      const links = [...svg.querySelectorAll('[data-a]')];
-      const desc = document.getElementById('sys-desc');
-      const hover = matchMedia('(hover: hover)').matches;
-      const idle = desc.textContent = hover ? 'Hover a part' : 'Tap a part';
-      let hot = null;
-
-      // Hover a part: light it and its wires, dim everything it doesn't touch
-      const focus = id => {
-        hot = id;
-        const near = new Set([id]);
-        links.forEach(l => { if (l.dataset.a === id) near.add(l.dataset.b); if (l.dataset.b === id) near.add(l.dataset.a); });
-        parts.forEach(p => { p.classList.toggle('hot', p.dataset.part === id); p.classList.toggle('dim', !!id && !near.has(p.dataset.part)); });
-        links.forEach(l => { const on = !!id && (l.dataset.a === id || l.dataset.b === id); l.classList.toggle('on', on); l.classList.toggle('dim', !!id && !on); });
-        desc.textContent = id ? parts.find(p => p.dataset.part === id).dataset.desc : idle;
-        fig.classList.toggle('reading', !!id);
-      };
-      parts.forEach((p, i) => {
-        p.style.setProperty('--i', i);
-        p.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') focus(p.dataset.part); });
-        p.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') focus(null); });
-        p.addEventListener('click', () => { if (!hover) focus(hot === p.dataset.part ? null : p.dataset.part); });
-      });
-
-      // Packets: small isometric cubes that travel each wire
-      const layer = svg.querySelector('.sm-pkts');
-      const cube = '<path class="f" d="M0-6.5 5.6-3.25V3.25L0 6.5-5.6 3.25V-3.25Z"/><path fill="none" d="M-5.6-3.25 0 0 5.6-3.25M0 0V6.5"/>';
-      const routes = links.map(l => ({ l, len: l.getTotalLength(), fix: l.classList.contains('sm-up'), lane: l.classList.contains('sm-lane'), next: 0 }));
-      const spawn = r => {
-        const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
-        g.setAttribute('class', 'sm-pkt' + (r.fix ? ' fix' : ''));
-        g.innerHTML = cube;
-        layer.append(g);
-        return g;
-      };
-      const place = (g, r, p) => { const pt = r.l.getPointAtLength(p * r.len); g.setAttribute('transform', `translate(${pt.x.toFixed(1)} ${pt.y.toFixed(1)})`); };
-
-      const boxes = [...svg.querySelectorAll('.sm-box')];
-      if (reduceMotion) {
-        routes.forEach(r => place(spawn(r), r, r.lane ? 0.5 : 0.55));
-        boxes.forEach(b => b.classList.add('on'));
-        return;
-      }
-
-      let live = [], running = false, raf = 0, logStep = 0, logTimer = 0;
-      const gap = r => r.fix ? 5200 + Math.random() * 2600 : r.lane ? 2600 + Math.random() * 1400 : 2400 + Math.random() * 2600;
-      const frame = now => {
-        for (const r of routes) {
-          if (now < r.next) continue;
-          live.push({ r, g: spawn(r), t0: now, dur: r.len / (r.lane ? 40 : 85) * 1000 });
-          r.next = now + gap(r);
-        }
-        live = live.filter(k => {
-          const p = (now - k.t0) / k.dur;
-          if (p >= 1) { k.g.remove(); return false; }
-          place(k.g, k.r, p);
-          k.g.setAttribute('opacity', (Math.min(1, p / 0.12, (1 - p) / 0.12) * (k.r.l.classList.contains('dim') ? 0.25 : 1)).toFixed(2));
-          return true;
-        });
-        raf = requestAnimationFrame(frame);
-      };
-      const start = () => {
-        if (running) return;
-        running = true;
-        const now = performance.now();
-        routes.forEach(r => { r.next = Math.max(r.next, now + Math.random() * 1800); });
-        live.forEach(k => { if (k.paused) { k.t0 = now - (k.paused - k.t0); k.paused = 0; } });
-        raf = requestAnimationFrame(frame);
-        // The run log ticks through its rows, then clears and starts again
-        logTimer = setInterval(() => { logStep = (logStep + 1) % (boxes.length + 2); boxes.forEach((b, i) => b.classList.toggle('on', i < logStep)); }, 1100);
-      };
-      const stop = () => {
-        if (!running) return;
-        running = false;
-        cancelAnimationFrame(raf); clearInterval(logTimer);
-        const now = performance.now();
-        live.forEach(k => { k.paused = now; });
-      };
-
-      // Reveal once on scroll, then only animate while on screen
-      let shown = false, ready = false, visible = false;
-      new IntersectionObserver(([e]) => {
-        visible = e.isIntersecting;
-        if (visible && !shown) {
-          shown = true;
-          fig.classList.add('in');
-          setTimeout(() => fig.classList.add('done'), 1800);
-          setTimeout(() => { ready = true; if (visible && !document.hidden) start(); }, 1200);
-        } else if (ready) {
-          visible && !document.hidden ? start() : stop();
-        }
-      }, { threshold: 0.2 }).observe(fig);
-      document.addEventListener('visibilitychange', () => { document.hidden ? stop() : visible && ready && start(); });
-    })();
-
     /* ---------- Booking form: one row per submission in the Google Sheet ---------- */
     // Google Apps Script web app bound to the bookings sheet
     const BOOK_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxZC3Jy5_6ayQOV7JOX5dIZVWT70vaT-sC2OltKmM4kszQmafWmW5jUZjhKlm_RHbdRiA/exec';
@@ -1479,7 +1066,7 @@
 
     /* ---------- Scroll reveals ---------- */
     if (!reduceMotion) {
-      const groups = ['.hero-copy > *', '.audience > *', '.split-head', '.feature', '.section-head > *', '.compare > div', '.compare li', '.about-copy > p', '.faq details', '.book-head > *', '.book-side', '.closing-cta > *'];
+      const groups = ['.hero-copy > *', '.audience > *', '.split-head', '.feature', '.section-head > *', '.compare > div', '.compare li', '.steps > li', '.incl li', '.price > *', '.faq details', '.book-head > *', '.book-side', '.closing-cta > *'];
       for (const sel of groups) {
         const byParent = new Map();
         document.querySelectorAll(sel).forEach(el => {
